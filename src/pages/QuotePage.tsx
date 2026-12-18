@@ -16,7 +16,7 @@ export default function QuotePage() {
           <div className="container-page grid gap-8 lg:grid-cols-12 lg:gap-6 items-start">
             <div className="lg:col-span-7">
               <Reveal><span className="eyebrow">{c.quotePage.eyebrow}</span></Reveal>
-              <Reveal delay={0.06}><h1 className="mt-4" style={{ fontSize: 'clamp(44px, 4.8vw, 66px)' }}>{c.quotePage.heading}</h1></Reveal>
+              <Reveal delay={0.06}><h1 className="mt-4 h1-page">{c.quotePage.heading}</h1></Reveal>
               <Reveal delay={0.12}><p className="mt-5 lede">{c.quotePage.intro}</p></Reveal>
             </div>
             <div className="lg:col-span-5">

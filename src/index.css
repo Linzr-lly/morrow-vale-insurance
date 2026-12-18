@@ -35,6 +35,31 @@
   h2 { font-size: clamp(34px, 3.5vw, 50px); line-height: 1.08; letter-spacing: -0.02em; font-weight: 600; }
   h3 { font-size: 25px; line-height: 1.2; font-weight: 600; }
 
+  /* 中文：字宽更大且无词间空格，缩小字号并放宽行高，避免末行孤字 */
+  html[lang='zh-CN'] h1 {
+    font-size: clamp(38px, 4.1vw, 58px);
+    line-height: 1.16;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  html[lang='zh-CN'] h2 {
+    font-size: clamp(30px, 3.1vw, 44px);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  html[lang='zh-CN'] blockquote,
+  html[lang='zh-CN'] .lede { line-height: 1.75; }
+
+  /* 内页标题：英文保持原尺度，中文收敛避免孤字 */
+  .h1-page { font-size: clamp(44px, 4.8vw, 66px); line-height: 1.04; }
+  html[lang='zh-CN'] .h1-page {
+    font-size: clamp(34px, 3.6vw, 50px);
+    line-height: 1.18;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
   p { margin: 0; }
   a { color: var(--pine); }
   button, input, select { font: inherit; }
