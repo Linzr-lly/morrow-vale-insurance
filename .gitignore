@@ -1,0 +1,16 @@
+# ===== 环境变量（含配置，严禁提交）=====
+.env
+.env.*
+!.env.example
+
+# ===== 依赖 =====
+node_modules/
+
+# ===== 构建产物（由 npm run build 生成）=====
+dist/
+*.tsbuildinfo
+
+# ===== 工具缓存 =====
+.vite/
+*.log
+.DS_Store

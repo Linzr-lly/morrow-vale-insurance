@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#183B35"/>
+  <!-- open door: frame, swung panel, knob -->
+  <path d="M18 14h22v36H18z" stroke="#F4F0E6" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M40 17l9-3v32l-9-3" stroke="#C86F4B" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="35" cy="33" r="1.9" fill="#C86F4B"/>
+  <path d="M14 50h36" stroke="#DCE5D8" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
